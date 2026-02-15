@@ -1,0 +1,27 @@
+{
+  "name": "alvorada-network-rpg",
+  "version": "1.0.0",
+  "description": "Servidor Premium de Roleplay - Alvorada NetWork RPG",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "RPG",
+    "Roleplay",
+    "Servidor",
+    "Alvorada",
+    "NetWork"
+  ],
+  "authors": [
+    "Joaobl4ck_NetWork",
+    "DeLaCruz_NetWork"
+  ],
+  "license": "Proprietário",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arodrigues90651-hue/Alvorada-NetWork-"
+  },
+  "homepage": "https://github.com/arodrigues90651-hue/Alvorada-NetWork-#readme"
+}
